@@ -1,0 +1,10 @@
+/* Test karne ke liye background color badlein */
+body {
+    background-color: #f8f9fa !important;
+}
+
+/* Container ko chota aur darmiyan mein karne ke liye */
+.container {
+    max-width: 960px !important;
+    margin: 0 auto !important;
+}
